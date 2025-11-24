@@ -67,6 +67,7 @@ class ServerInput():
                 #     print(f"Event: {event}")
 
                 if isinstance(event, MouseEvent):
+                    print(event, self.x_scale, self.y_scale)
                     self.mouse.actuate(event, self.x_scale, self.y_scale)
                 elif isinstance(event, KeyboardEvent):
                     self.keyboard.actuate(event)
